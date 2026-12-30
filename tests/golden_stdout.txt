@@ -1,0 +1,19 @@
+Ackermann Function A(m, n)
+
+   m     n        A(m,n)  digits
+────────────────────────────────────────────────
+   0     0             1  1 digits
+   0     5             6  1 digits
+   0    10            11  2 digits
+   1     1             3  1 digits
+   1     5             7  1 digits
+   1    10            12  2 digits
+   2     2             7  1 digits
+   2     5            13  2 digits
+   2    10            23  2 digits
+   3     3            61  2 digits
+   3     5           253  3 digits
+   3     6           509  3 digits
+   4     1         65533  5 digits
+
+A(4, 2) is too large to compute directly — it has 19729 decimal digits.
