@@ -12,7 +12,7 @@
 [package]
 edition = "2024"
 name = "ackermann_function"
-version = "0.2.0"
+version = "0.2.1"
 build = false
 autolib = false
 autobins = false
@@ -20,6 +20,8 @@ autoexamples = false
 autotests = false
 autobenches = false
 description = "Ackermann function A(m,n): exact u64 values, closed forms for m<=3, overflow-aware, iterative implementation"
+repository = "https://github.com/SuperInstance/ackermann_function"
+homepage = "https://crates.io/crates/ackermann_function"
 documentation = "https://docs.rs/ackermann_function"
 readme = "README.md"
 keywords = [
